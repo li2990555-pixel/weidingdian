@@ -202,19 +202,6 @@ flowchart LR
 
 ---
 
-## 设计历程
-
-```mermaid
-timeline
-    title 产品开发流程
-    pm-brainstorm : 三方案发散<br/>选定深度版
-    pm-clarify : 四个需求细化<br/>写前/写中/写后/存储
-    pm-skill-design : 架构设计<br/>工具 · 对话流 · 输出
-    pm-mvp : MVP 范围确认
-    SKILL.md 开发 : 可运行的 skill 文件
-    PRD : 完整产品需求文档
-```
-
 ---
 
 ## 许可
